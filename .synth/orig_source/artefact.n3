@@ -1,0 +1,5 @@
+@prefix dct: <http://purl.org/dc/terms/> .
+<https://webizen.au/scenes/cotter/cotter-picnic-shelter> dct:title "Cotter Bend Picnic Shelter" ;
+  dct:creator "Timothy Charles Holborn" ;
+  dct:source <https://www.parks.act.gov.au/find-a-nature-park/murrumbidgee-river-corridor/cotter-bend>, <https://www.openstreetmap.org/copyright> ;
+  dct:description "Original low-detail gabled picnic shelter inspired by the mapped picnic site. The dimensions and material are an authored visual interpretation." .

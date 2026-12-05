@@ -1,0 +1,10 @@
+{
+  "schema": "synth.project/v2",
+  "name": "cotter-picnic-shelter",
+  "domain": "made_world",
+  "entity_iri": "https://qualia.poiesis.org/entities/cotter-picnic-shelter",
+  "entry_source": "source/cotter-picnic-shelter.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

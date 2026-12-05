@@ -1,0 +1,7 @@
+requires [capability("capability.invoke")];
+let mesh = capability.invoke("hypermedia.manifold.import_mesh", {input: "cotter-picnic-shelter.glb", format: "glb"});
+let sealed = capability.invoke("hypermedia.manifold.compile_10d_pbr", {
+    mesh: mesh, entity_iri: "https://webizen.au/scenes/cotter/cotter-picnic-shelter",
+    topology: false, spatial_index: false
+});
+let mut asset = {files: [{key: "cotter-picnic-shelter.10d", resource: sealed}]};
