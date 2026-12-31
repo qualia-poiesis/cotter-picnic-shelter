@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 56320,
-    "path": "\\\\?\\C:\\github\\poiesis\\cotter-picnic-shelter\\dist\\cotter-picnic-shelter.10d",
+    "path": "\\/?/<workspace>/poiesis/cotter-picnic-shelter/dist/cotter-picnic-shelter.10d",
     "sha256": "e77ecc889f18ee4d03019cc8519004f9cb22c92592d7a6293968688bb4e470c3"
   },
   "textures": {
