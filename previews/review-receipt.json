@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 115008,
-    "path": "\\\\?\\C:\\github\\poiesis\\cotter-picnic-shelter\\dist\\cotter-picnic-shelter.10d",
+    "path": "cotter-picnic-shelter/dist/cotter-picnic-shelter.10d",
     "sha256": "9235f100e96f271c7d0890f7aa7ff0ba283fa83c59ebcc5e3776b2dfe2db7b2c"
   },
   "textures": {
     "asset_key": "outputs/cotter-picnic-shelter.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\cotter-picnic-shelter\\dist\\cotter-picnic-shelter.hmc",
+    "hmc_path": "cotter-picnic-shelter/dist/cotter-picnic-shelter.hmc",
     "hmc_sha256": "8041481a0056aafd639bd936002f59be4bfb0c8bea283d77e9a45e6d579b828e",
     "requested": 0,
     "resident": 0
